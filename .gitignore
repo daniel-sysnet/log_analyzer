@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Output and generated files
+output/
+*.log
+*.sqlite3
+*.db
+*.csv
+*.json
+*.png
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
+
+# Packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# OS files
+.DS_Store
+Thumbs.db

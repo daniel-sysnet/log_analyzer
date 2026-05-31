@@ -1,0 +1,8 @@
+2026/05/28 10:01:00 [info] 1234#0: *1 client 192.168.1.45 connected to 0.0.0.0:80
+2026/05/28 10:08:00 [error] 1235#0: *2 connect() failed (111) while connecting to upstream, client: 203.0.113.7, server: example.com
+2026/05/28 10:08:01 [error] 1235#0: *3 connect() failed (111) while connecting to upstream, client: 203.0.113.7, server: example.com
+2026/05/28 10:08:02 [error] 1235#0: *4 connect() failed (111) while connecting to upstream, client: 203.0.113.7, server: example.com
+2026/05/28 10:15:00 [info] 1236#0: *5 client 10.0.0.8 connected to 0.0.0.0:80
+2026/05/28 10:20:00 [warn] 1237#0: *6 client 198.51.100.9 exceeded rate limit
+2026/05/28 10:20:01 [warn] 1237#0: *7 client 198.51.100.9 exceeded rate limit
+2026/05/28 10:20:02 [warn] 1237#0: *8 client 198.51.100.9 exceeded rate limit
